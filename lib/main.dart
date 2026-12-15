@@ -61,7 +61,7 @@ class _HomePageState extends State<HomePage> {
     }
 
     if (apiKey == 'PUT_YOUR_RAPIDAPI_KEY_HERE') {
-      showMessage('أضف مفتاح RapidAPI أولاً');
+      showMessage('b7a226349dmshe6962f8400d6eedp1d6c1ejsne5229da5f4cc');
       return;
     }
 
