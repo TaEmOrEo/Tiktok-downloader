@@ -60,10 +60,10 @@ class _HomePageState extends State<HomePage> {
       return;
     }
 
-    if (apiKey == 'b7a226349dmshe6962f8400d6eedp1d6c1ejsne5229da5f4cc') {
-      showMessage('ضع المفتاح في الداله');
-      return;
-    }
+    if (apiKey == 'YOUR_API_KEY') {
+  showMessage('ضع المفتاح في الداله');
+  return;
+}
 
     setState(() {
       loading = true;
