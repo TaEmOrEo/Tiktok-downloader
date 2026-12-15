@@ -11,7 +11,7 @@ void main() {
 }
 
 const String apiKey = 'b7a226349dmshe6962f8400d6eedp1d6c1ejsne5229da5f4cc';
-const String apiHost = 'tiktok-video-no-watermark2.p.rapidapi.com';
+const String apiUrl = 'https://tiktok-video-no-watermark2.p.rapidapi.com';
 
 class DownloaderApp extends StatelessWidget {
   const DownloaderApp({super.key});
@@ -73,7 +73,7 @@ class _HomePageState extends State<HomePage> {
 
     try {
       final response = await http.post(
-        Uri.parse('https://$apiHost'),
+        Uri.parse(apiUrl),
         headers: {
           'User-Agent': 'okhttp/3.12.0',
           'Accept-Encoding': 'gzip',
